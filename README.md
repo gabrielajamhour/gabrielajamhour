@@ -3,6 +3,20 @@ I’m a Computer Engineering + Business Administration student at Universitat Po
 
 I like turning ideas into working projects — from desktop applications and interactive web experiences to data analysis and dashboards.
 
+## 🔎 Selected Work
+
+- **[Supermarket Pricing Dashboard](https://github.com/gabrielajamhour/Supermarket-Pricing-Dashboard)** — Python, Pandas, NumPy, Streamlit and Plotly applied to retail pricing analysis.
+- **[IPC Gibraltar](https://github.com/gabrielajamhour/IPC-Gibraltar-2025)** — Java, JavaFX and SQLite desktop application for interactive nautical-chart practice.
+- **[Journal](https://github.com/gabrielajamhour/journal)** — React + Vite frontend project exploring state-driven page-turning interactions.
+- **[My Little Corner](https://github.com/gabrielajamhour/my-little-corner)** — React/Vite creative web project.
+
+## 💼 Experience
+
+- **180 Degrees Consulting Valencia** — Consultant, 2025–2026
+- **Daidalonic, UPV** — Corporate Software Division, 2025–2026
+
+More about my projects and experience: **[gabrielajamhour.github.io](https://gabrielajamhour.github.io/)**.
+
 ## 🌐 Socials:
 <p>
   <a href="https://instagram.com/gabijamhour">
