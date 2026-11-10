@@ -63,10 +63,3 @@ More about my projects and experience: **[gabrielajamhour.github.io](https://gab
 </p>
 
 **Currently learning:** Flask, TypeScript, backend/API development, and software engineering practices.
-
-# 📊 GitHub Stats:
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gabrielajamhour&theme=default" height="150"/>
-  <img src="https://streak-stats.demolab.com/?user=gabrielajamhour&theme=default" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielajamhour&layout=compact&theme=default" height="150"/>
-</p>
